@@ -1,0 +1,11 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Kathmandu demonstration point",
+    "note": "Illustrative example coordinate, not a surveyed asset."
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [85.3240, 27.7172]
+  }
+}
