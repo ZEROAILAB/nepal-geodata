@@ -1,45 +1,77 @@
 #!/usr/bin/env python3
-"""Fetch a selected Glacial Lake Observatory GeoPackage from Zenodo record 19370146.
+"""List and download a file from the GLO Zenodo record by DOI.
 
-Requires: pip install requests
-The script resolves the file URL from Zenodo's record API rather than guessing
-storage URLs, saves the record metadata, and verifies the published MD5.
+Install: pip install requests
+First list deposited files:
+  python scripts/fetch_glo_v2.py
+Then download using an exact listed filename:
+  python scripts/fetch_glo_v2.py --file EXACT_FILENAME
+
+The script resolves DOI 10.5281/zenodo.17802333 through Zenodo's API.
+It never guesses file names, checksums or storage URLs.
 """
-import hashlib, json
+import argparse
+import hashlib
+import json
 from pathlib import Path
 import requests
 
-RECORD_ID = "19370146"
-TARGET = "S2_20172024_NTB_GLOID_UniqueLakes_v1.02.gpkg"
-EXPECTED_MD5 = "24e0e2c4285adec641a9b3725255433a"
+DOI = "10.5281/zenodo.17802333"
+API = "https://zenodo.org/api/records/17802333"
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data/raw"
-RAW.mkdir(parents=True, exist_ok=True)
+RAW = ROOT / "data/raw/glo"
 
-api = f"https://zenodo.org/api/records/{RECORD_ID}"
-response = requests.get(api, timeout=60)
-response.raise_for_status()
-record = response.json()
-(RAW / "zenodo_glo_record_19370146.json").write_text(
-    json.dumps(record, indent=2), encoding="utf-8"
-)
-entry = next((f for f in record.get("files", []) if f.get("key") == TARGET), None)
-if entry is None:
-    raise SystemExit(f"File {TARGET!r} not found in Zenodo record {RECORD_ID}")
-url = entry.get("links", {}).get("self") or entry.get("links", {}).get("download")
-if not url:
-    raise SystemExit("Zenodo API did not provide a file download URL")
-dest = RAW / TARGET
-with requests.get(url, stream=True, timeout=(30, 300)) as r:
-    r.raise_for_status()
-    with dest.open("wb") as f:
-        for chunk in r.iter_content(chunk_size=1024 * 1024):
-            if chunk:
-                f.write(chunk)
-md5 = hashlib.md5(dest.read_bytes()).hexdigest()
-if md5 != EXPECTED_MD5:
-    dest.unlink(missing_ok=True)
-    raise SystemExit(f"MD5 mismatch: expected {EXPECTED_MD5}, got {md5}; file removed")
-print(f"Downloaded and checksum-verified: {dest}")
-print(f"MD5: {md5}")
-print("Next: inspect README, CRS, fields and geographic coverage before any Nepal clip.")
+def checksum(path, algorithm):
+    h = hashlib.new(algorithm)
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--file", help="Exact filename from Zenodo record")
+    args = parser.parse_args()
+    response = requests.get(API, timeout=60)
+    response.raise_for_status()
+    record = response.json()
+    RAW.mkdir(parents=True, exist_ok=True)
+    (RAW / "zenodo_record.json").write_text(
+        json.dumps(record, indent=2), encoding="utf-8"
+    )
+    files = record.get("files", [])
+    print("DOI:", DOI)
+    print("Title:", record.get("metadata", {}).get("title", "unknown"))
+    for item in files:
+        print("-", item.get("key"), "|", item.get("size"), "bytes |",
+              item.get("checksum", "checksum not supplied"))
+    if not args.file:
+        print("\nNo file downloaded. Inspect the list, then rerun with --file.")
+        return
+    item = next((f for f in files if f.get("key") == args.file), None)
+    if item is None:
+        raise SystemExit("Exact filename not found in this DOI record.")
+    url = item.get("links", {}).get("self") or item.get("links", {}).get("download")
+    if not url:
+        raise SystemExit("Zenodo API did not return a download URL.")
+    destination = RAW / item["key"]
+    with requests.get(url, stream=True, timeout=(30, 300)) as r:
+        r.raise_for_status()
+        with destination.open("wb") as output:
+            for chunk in r.iter_content(1024 * 1024):
+                if chunk:
+                    output.write(chunk)
+    expected = item.get("checksum", "")
+    if ":" in expected:
+        algorithm, expected_value = expected.split(":", 1)
+        actual = checksum(destination, algorithm)
+        if actual.lower() != expected_value.lower():
+            destination.unlink(missing_ok=True)
+            raise SystemExit("Checksum mismatch; downloaded file removed.")
+        print("Checksum verified:", algorithm, actual)
+    else:
+        print("WARNING: no checksum supplied by Zenodo; verify file size manually.")
+    print("Saved:", destination)
+
+if __name__ == "__main__":
+    main()
