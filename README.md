@@ -1,4 +1,19 @@
-# Nepal Geodata 🇳🇵
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="360"/>
+
+  <h1>Nepal Geodata</h1>
+  <p><strong>Open geospatial validation tools and reproducible GIS workflows for Nepal</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Geospatial%20Data-334155?style=for-the-badge" alt="Geospatial Data"/>
+    <img src="https://img.shields.io/badge/status-early%20development-64748B?style=for-the-badge" alt="early development"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/nepal-geodata">Repository</a></p>
+
+</div>
+
+---
 
 Open geospatial validation tools and reproducible GIS workflows for Nepal.
 
