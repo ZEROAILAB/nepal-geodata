@@ -1,0 +1,58 @@
+{
+  "registry_version": "1.0.0",
+  "project": "ZERO Nepal Encyclopedia",
+  "collection": "Nepal hydrography public image references",
+  "policy": "Images are embedded from Wikimedia Commons. Re-check each file page and licence before publication. Preserve author attribution, link to the licence, and indicate modifications. Do not imply endorsement.",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "assets": [
+    {
+      "id": "IMG-NP-RARA-001",
+      "subject": "Rara Lake, Mugu",
+      "author": "Chandra Chakradhar",
+      "date": "2017-09-07",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rara_Lake,_Mugu,_Nepal.jpg",
+      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rara_Lake,_Mugu,_Nepal.jpg?width=1200",
+      "license": "CC BY-SA 4.0",
+      "caption_en": "Morning view of Rara Lake, Mugu, Nepal.",
+      "caption_ne": "मुगुको रारा तालको बिहानको दृश्य।",
+      "changes": "No changes; remotely embedded."
+    },
+    {
+      "id": "IMG-NP-PHOKSUNDO-001",
+      "subject": "Shey Phoksundo Lake, Dolpa",
+      "author": "Nirojsedhai",
+      "date": "2021-10-20",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Phoksundo.jpg",
+      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoksundo.jpg?width=1200",
+      "license": "CC BY-SA 4.0",
+      "caption_en": "Phoksundo Lake viewed from its northern end.",
+      "caption_ne": "उत्तरी किनाराबाट देखिएको फोक्सुण्डो ताल।",
+      "changes": "No changes; remotely embedded."
+    },
+    {
+      "id": "IMG-NP-GOKYO-001",
+      "subject": "Gokyo Lake, Solukhumbu",
+      "author": "Nir gurung",
+      "date": "2018-11-29",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gokyo_lake_2019.jpg",
+      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gokyo_lake_2019.jpg?width=1200",
+      "license": "CC BY-SA 4.0",
+      "caption_en": "Gokyo Lake in Sagarmatha National Park.",
+      "caption_ne": "सगरमाथा राष्ट्रिय निकुञ्जस्थित गोक्यो ताल।",
+      "changes": "No changes; remotely embedded."
+    },
+    {
+      "id": "IMG-NP-PHEWA-001",
+      "subject": "Phewa Lake, Pokhara",
+      "author": "Saddam19",
+      "date": "2024-11-03",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_Pokhara44.jpg",
+      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phewa_Lake_Pokhara44.jpg?width=1200",
+      "license": "CC BY-SA 4.0",
+      "caption_en": "Phewa Lake, Pokhara.",
+      "caption_ne": "पोखराको फेवाताल।",
+      "changes": "No changes; remotely embedded."
+    }
+  ]
+}
