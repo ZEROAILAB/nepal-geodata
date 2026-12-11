@@ -1,8 +1,7 @@
 {
-  "registry_version": "1.0.0",
+  "registry_version": "1.1.0",
   "project": "ZERO Nepal Encyclopedia",
-  "collection": "Nepal hydrography public image references",
-  "policy": "Images are embedded from Wikimedia Commons. Re-check each file page and licence before publication. Preserve author attribution, link to the licence, and indicate modifications. Do not imply endorsement.",
+  "policy": "Only file pages whose attribution and licence were checked are listed here. Re-check at publication time. Remote embedding does not transfer copyright or imply ownership.",
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "assets": [
@@ -14,20 +13,8 @@
       "file_page": "https://commons.wikimedia.org/wiki/File:Rara_Lake,_Mugu,_Nepal.jpg",
       "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rara_Lake,_Mugu,_Nepal.jpg?width=1200",
       "license": "CC BY-SA 4.0",
-      "caption_en": "Morning view of Rara Lake, Mugu, Nepal.",
+      "caption_en": "Morning view of Lake Rara, Mugu, Nepal.",
       "caption_ne": "मुगुको रारा तालको बिहानको दृश्य।",
-      "changes": "No changes; remotely embedded."
-    },
-    {
-      "id": "IMG-NP-PHOKSUNDO-001",
-      "subject": "Shey Phoksundo Lake, Dolpa",
-      "author": "Nirojsedhai",
-      "date": "2021-10-20",
-      "file_page": "https://commons.wikimedia.org/wiki/File:Phoksundo.jpg",
-      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoksundo.jpg?width=1200",
-      "license": "CC BY-SA 4.0",
-      "caption_en": "Phoksundo Lake viewed from its northern end.",
-      "caption_ne": "उत्तरी किनाराबाट देखिएको फोक्सुण्डो ताल।",
       "changes": "No changes; remotely embedded."
     },
     {
@@ -40,18 +27,6 @@
       "license": "CC BY-SA 4.0",
       "caption_en": "Gokyo Lake in Sagarmatha National Park.",
       "caption_ne": "सगरमाथा राष्ट्रिय निकुञ्जस्थित गोक्यो ताल।",
-      "changes": "No changes; remotely embedded."
-    },
-    {
-      "id": "IMG-NP-PHEWA-001",
-      "subject": "Phewa Lake, Pokhara",
-      "author": "Saddam19",
-      "date": "2024-11-03",
-      "file_page": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_Pokhara44.jpg",
-      "embed_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phewa_Lake_Pokhara44.jpg?width=1200",
-      "license": "CC BY-SA 4.0",
-      "caption_en": "Phewa Lake, Pokhara.",
-      "caption_ne": "पोखराको फेवाताल।",
       "changes": "No changes; remotely embedded."
     }
   ]
