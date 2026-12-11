@@ -1,14 +1,10 @@
 {
-  "source_id": "NP-HYD-GLO-2017-2024-V2",
-  "publisher": "Zenodo / Glacial Lake Observatory authors",
-  "record_url": "https://zenodo.org/records/19370146",
-  "version": "v2",
-  "doi": "10.5281/zenodo.19370146",
-  "publication_date": "2026-04-01",
-  "preferred_initial_layer": "S2_20172024_NTB_GLOID_UniqueLakes_v1.02.gpkg",
-  "preferred_initial_layer_md5": "24e0e2c4285adec641a9b3725255433a",
-  "preferred_initial_layer_size_mb": 7.8,
-  "alternate_layer": "S1_20172024_NTB_GLOID_UniqueLakesv1.02.gpkg",
-  "alternate_layer_md5": "684d090af3bbb701052492e27d0d7fa2",
-  "note": "Download from Zenodo record API; inspect README and metadata, verify checksum, and do not assume NTB filename means Nepal-only. Confirm geographic coverage and CRS before clipping."
+  "source_id": "NP-HYD-GLO-2017-2024",
+  "publisher": "Rawlins et al. / Earth System Science Data; supporting data on Zenodo",
+  "article_doi": "10.5194/essd-18-5143-2026",
+  "dataset_doi": "10.5281/zenodo.17802333",
+  "record_url": "https://zenodo.org/records/17802333",
+  "version": "Resolve from live Zenodo API at download time; do not hardcode guessed file names.",
+  "data_acquisition_status": "registered_not_yet_downloaded",
+  "note": "The paper identifies DOI 10.5281/zenodo.17802333 as supporting data. Earlier draft record 19370146, guessed filenames and guessed checksums are superseded. Query the Zenodo API and inspect deposited filenames, checksums, licence, README, CRS and geographic coverage before selecting any file."
 }
