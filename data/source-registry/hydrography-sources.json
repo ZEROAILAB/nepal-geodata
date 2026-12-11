@@ -1,0 +1,118 @@
+{
+  "registry_version": "0.1.0",
+  "project": "ZERO Nepal Encyclopedia",
+  "workstream": "hydrography",
+  "created_at": "2026-12-11",
+  "sources": [
+    {
+      "source_id": "NP-HYD-NLCDC-LAKE-INVENTORY",
+      "publisher": "National Lake Conservation Development Committee, Government of Nepal",
+      "title": "Final Inventory of Lakes in Nepal and district annexes",
+      "url": "https://nepallake.gov.np/",
+      "source_type": "government_inventory",
+      "geographic_scope": "Nepal",
+      "themes": [
+        "lakes",
+        "wetlands",
+        "names",
+        "district_inventory"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "review_required",
+      "licence": null,
+      "quality_notes": "Inspect inventory date, feature definitions, district coverage, source methods and duplicate handling."
+    },
+    {
+      "source_id": "NP-HYD-DHM-LAKES-RESERVOIRS",
+      "publisher": "Department of Hydrology and Meteorology, Government of Nepal",
+      "title": "Lakes and Reservoirs / Bathymetry Data of Different Lakes",
+      "url": "https://dhm.gov.np/hydrology/lakes-and-reservoirs",
+      "source_type": "government_dataset",
+      "geographic_scope": "Nepal",
+      "themes": [
+        "lakes",
+        "reservoirs",
+        "bathymetry",
+        "elevation",
+        "surface_area"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "review_required",
+      "licence": null,
+      "quality_notes": "Do not generalize bathymetry coverage to all lakes; retain survey year and units."
+    },
+    {
+      "source_id": "NP-HYD-GLO-2017-2024",
+      "publisher": "Earth System Science Data / Glacial Lake Observatory authors",
+      "title": "Glacial Lake Observatory: annual dataset of glacial lakes in Nepal and transboundary catchments (2017–2024)",
+      "url": "https://essd.copernicus.org/articles/18/5143/2026/",
+      "source_type": "research_dataset",
+      "geographic_scope": "Nepal and transboundary catchments",
+      "themes": [
+        "glacial_lakes",
+        "satellite_imagery",
+        "time_series",
+        "change_detection"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "verify_dataset_licence",
+      "licence": null,
+      "quality_notes": "Use the dataset DOI and metadata for acquisition. Preserve sensor, year, thresholds and validation information."
+    },
+    {
+      "source_id": "GLOBAL-HYD-HYDROSHEDS",
+      "publisher": "HydroSHEDS",
+      "title": "HydroSHEDS products: HydroRIVERS, HydroLAKES, HydroBASINS and related layers",
+      "url": "https://www.hydrosheds.org/products",
+      "source_type": "global_geospatial_dataset",
+      "geographic_scope": "Global, subset Nepal",
+      "themes": [
+        "rivers",
+        "lakes",
+        "basins",
+        "flow_direction",
+        "hydrology"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "verify_product_specific_terms",
+      "licence": null,
+      "quality_notes": "Record product version, resolution, scale, lineage and omissions; global coverage is not a complete national inventory."
+    },
+    {
+      "source_id": "NP-HYD-ICIMOD-CNRDS",
+      "publisher": "International Centre for Integrated Mountain Development",
+      "title": "ICIMOD Regional Database System datasets",
+      "url": "https://cnrds.icimod.org/",
+      "source_type": "regional_geospatial_catalogue",
+      "geographic_scope": "Hindu Kush Himalaya; dataset-specific",
+      "themes": [
+        "river_networks",
+        "water_bodies",
+        "glaciers",
+        "hazards"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "dataset_specific_review",
+      "licence": null,
+      "quality_notes": "Some datasets use older topographic sheets and limited park coverage; inspect metadata individually."
+    },
+    {
+      "source_id": "NP-GEO-NATIONAL-GEOPORTAL",
+      "publisher": "Survey Department / National Spatial Data Center, Government of Nepal",
+      "title": "National Geoportal",
+      "url": "https://www.nationalgeoportal.gov.np/",
+      "source_type": "government_geospatial_catalogue",
+      "geographic_scope": "Nepal",
+      "themes": [
+        "administrative_boundaries",
+        "topography",
+        "hydrography",
+        "base_maps"
+      ],
+      "data_acquisition_status": "catalogued_not_yet_downloaded",
+      "rights_status": "dataset_specific_review",
+      "licence": null,
+      "quality_notes": "Use authoritative boundary data only after checking dataset metadata and terms."
+    }
+  ]
+}
