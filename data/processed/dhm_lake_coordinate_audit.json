@@ -1,0 +1,11 @@
+{
+  "dataset": "DHM public bathymetry table transcribed from source page",
+  "source_url": "https://dhm.gov.np/hydrology/lakes-and-reservoirs",
+  "accessed_date": "2026-12-11",
+  "record_count": 11,
+  "screening_method": "Broad rectangular coordinate screen; not a national boundary polygon test",
+  "screening_bbox": {"min_lat": 26.3, "max_lat": 30.5, "min_lon": 80.0, "max_lon": 88.3},
+  "flagged_count": 1,
+  "flagged_records": [{"name": "Rupa Lake", "latitude": 31.1515, "longitude": 51.1404, "result": "outside_broad_nepal_bbox_review_required"}],
+  "limitations": ["Rows were transcribed from the public HTML table; verify against the source before operational use.", "A rectangular screen is not an authoritative Nepal boundary check.", "Flagged coordinates are data-quality leads, not corrected values.", "This table contains bathymetry observations, not a complete national lake inventory."]
+}
