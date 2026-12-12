@@ -67,6 +67,8 @@ This release checks common GeoJSON structure, coordinate types and geographic co
 
 A coordinate falling within a rough Nepal bounding rectangle does not prove that it lies inside Nepal. National and administrative boundary checks will be added only with traceable, appropriately licensed boundary datasets.
 
+See [validation architecture](docs/validation-architecture.md) for the exact checks and a reproducibility record for GIS workflows.
+
 ## Dataset provenance
 
 Every future dataset should record:
